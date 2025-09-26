@@ -22,6 +22,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "lib/4d/authService.ts", "app/(auth)/login/succesPage.jsx", "app/(auth)/login/page.jsx", "context/AuthContext.jsx", "components/RequireAuth.jsx", "app/(auth)/signup/page.jsx", "app/page.jsx", "app/user/page.tsx", "app/user/trips/[id]/page.jsx", "app/layout.tsx"],
   "exclude": ["node_modules"]
 }

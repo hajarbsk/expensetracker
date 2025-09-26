@@ -5,3 +5,14 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+module.exports = {
+  async rewrites() {
+    return [
+      {
+        source: '/api/4d/:path*',
+        destination: 'http://localhost:8034/rest/:path*'
+      }
+    ]
+  }
+}
